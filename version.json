@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.0",
+  "versionCode": 5,
+  "versionName": "1.3.0",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-release.apk",
-  "sha256": "330125725df7061776f35dd7d4683b8714b28e184da71d8577be7f8909778641",
-  "releaseNotes": "v1.2.0: Perbaikan In-App Update (hapus UTF-8 BOM), Lockscreen ala AndroHeld, Kunci HP Jarak Jauh, Ceklis Izin Real-Time, & Kirim Log Diagnosa ke WhatsApp.",
+  "sha256": "f00fbf5d0f0008890df3480a2e5c56da6d2ac497aed4715dcd27f8c6105bde72",
+  "releaseNotes": "v1.3.0: Welcome Page Dark Cyber, Lockscreen PIN 6-Digit terenkripsi lokal di awal aplikasi, Auto-Lock saat minimize, & Sidik Jari.",
   "mandatory": false
 }
