@@ -1,8 +1,8 @@
 ﻿{
-  "versionCode": 1,
-  "versionName": "1.0.0",
+  "versionCode": 2,
+  "versionName": "1.1.0",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-release.apk",
-  "sha256": "d70c5137c7ed7034f414df22dec79cd8c090429e1307b305afd7ec9229ba1db6",
-  "releaseNotes": "Rilis awal KermenSF dengan tema Dark Cyber Bento & In-App Updater.",
+  "sha256": "ca8bc61b765b9ceef84166c705522b9ae937d46cc174f30b1aa841c2c9f5fcd1",
+  "releaseNotes": "v1.1.0: Layout Dark Cyber Bento (/ui-ux-pro-max), PIN + Sidik Jari Pemantau, Register Perangkat, Device Admin Anti-Uninstall, & Log Diagnostik.",
   "mandatory": false
 }
