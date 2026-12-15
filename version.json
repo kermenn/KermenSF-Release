@@ -1,0 +1,8 @@
+﻿{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-release.apk",
+  "sha256": "d70c5137c7ed7034f414df22dec79cd8c090429e1307b305afd7ec9229ba1db6",
+  "releaseNotes": "Rilis awal KermenSF dengan tema Dark Cyber Bento & In-App Updater.",
+  "mandatory": false
+}
