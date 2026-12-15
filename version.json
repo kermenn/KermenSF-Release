@@ -1,8 +1,8 @@
-﻿{
-  "versionCode": 3,
-  "versionName": "1.1.1",
+{
+  "versionCode": 4,
+  "versionName": "1.2.0",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-release.apk",
-  "sha256": "19a2231c895fe28f071bb94a17e6b94a6c495860912cdbc34906ef50bc10921e",
-  "releaseNotes": "v1.1.1: Penambahan tombol Cek Update berlabel jelas di Onboarding & Dashboard Pemantau.",
+  "sha256": "330125725df7061776f35dd7d4683b8714b28e184da71d8577be7f8909778641",
+  "releaseNotes": "v1.2.0: Perbaikan In-App Update (hapus UTF-8 BOM), Lockscreen ala AndroHeld, Kunci HP Jarak Jauh, Ceklis Izin Real-Time, & Kirim Log Diagnosa ke WhatsApp.",
   "mandatory": false
 }
