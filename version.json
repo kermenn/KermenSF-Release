@@ -1,8 +1,8 @@
 ﻿{
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.1.1",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-release.apk",
-  "sha256": "ca8bc61b765b9ceef84166c705522b9ae937d46cc174f30b1aa841c2c9f5fcd1",
-  "releaseNotes": "v1.1.0: Layout Dark Cyber Bento (/ui-ux-pro-max), PIN + Sidik Jari Pemantau, Register Perangkat, Device Admin Anti-Uninstall, & Log Diagnostik.",
+  "sha256": "19a2231c895fe28f071bb94a17e6b94a6c495860912cdbc34906ef50bc10921e",
+  "releaseNotes": "v1.1.1: Penambahan tombol Cek Update berlabel jelas di Onboarding & Dashboard Pemantau.",
   "mandatory": false
 }
