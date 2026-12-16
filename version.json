@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.1",
+  "versionCode": 11,
+  "versionName": "1.6.2",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-release.apk",
-  "sha256": "6062dfee4664538eeffa8f4f0efde957e32472235cffaa853679db9dbbc28c0c",
-  "releaseNotes": "v1.6.1: Perbaikan audit /impeccable (izin notifikasi Pemantau, dialog konfirmasi aksi sensitif, fix header 360dp, & baterai asli pada Check-In).",
+  "sha256": "db08c4387675328412d81c6c16b7183f8314279e134a54c19c7542a684603a90",
+  "releaseNotes": "v1.6.2: Rilis resmi R8 (ukuran lebih ramping) & Signed Keystore atas nama Yusril Irgi.",
   "mandatory": false
 }
