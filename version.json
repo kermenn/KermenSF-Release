@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6.0",
+  "versionCode": 10,
+  "versionName": "1.6.1",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-release.apk",
-  "sha256": "88a04cb2c83962e8f81cb22eabd2ddc85ee1e32c32ff98d261a080ac37011a67",
-  "releaseNotes": "v1.6.0: Notifikasi Darurat Real-Time Pemantau, Tombol Rute Google Maps, Minta Suara 10s On-Demand, Pengingat 23j30m + Check-In Aman, & Deteksi Ganti SIM.",
+  "sha256": "6062dfee4664538eeffa8f4f0efde957e32472235cffaa853679db9dbbc28c0c",
+  "releaseNotes": "v1.6.1: Perbaikan audit /impeccable (izin notifikasi Pemantau, dialog konfirmasi aksi sensitif, fix header 360dp, & baterai asli pada Check-In).",
   "mandatory": false
 }
