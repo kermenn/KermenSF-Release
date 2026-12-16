@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.0",
+  "versionCode": 9,
+  "versionName": "1.6.0",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-release.apk",
-  "sha256": "b3cd9638b9669c6a119f1f0623c28e0777d06e3a36718b7a0f024f0568cf50f5",
-  "releaseNotes": "v1.5.0: Geofencing (Zona Aman), Riwayat Rute Perjalanan, Alarm Keras Jarak Jauh, Tombol & Shortcut SOS Darurat, Intruder Selfie, & Cadangan SMS Offline (Fase 2).",
+  "sha256": "88a04cb2c83962e8f81cb22eabd2ddc85ee1e32c32ff98d261a080ac37011a67",
+  "releaseNotes": "v1.6.0: Notifikasi Darurat Real-Time Pemantau, Tombol Rute Google Maps, Minta Suara 10s On-Demand, Pengingat 23j30m + Check-In Aman, & Deteksi Ganti SIM.",
   "mandatory": false
 }
