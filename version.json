@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.1",
+  "versionCode": 7,
+  "versionName": "1.4.0",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-release.apk",
-  "sha256": "c383c0530eef6490e808c2a18c3beb044fd1eee482c581fa74309c389e43d8f6",
-  "releaseNotes": "v1.3.1: Pengunduh APK langsung dengan progress bar 0-100%, verifikasi SHA-256, & cek izin install otomatis.",
+  "sha256": "8bfc74cd821c16041b530974ad4609646e8c3f7cb39f37211265642851b1613d",
+  "releaseNotes": "v1.4.0: Perbaikan audit /impeccable (fix touch peta, auto-refresh ceklis izin, imePadding + scroll, MediaPlayer tunggal, auto-unlock DeviceLockoutScreen, & token warna).",
   "mandatory": false
 }
