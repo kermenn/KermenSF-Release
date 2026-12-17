@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "2.0.1",
+  "versionCode": 24,
+  "versionName": "2.0.2",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-User-release.apk",
-  "sha256": "b88cd0f3c0813abe6e56391cbf2674ada1758b7f7ba84ffe1d1c8b7adc521d36",
-  "releaseNotes": "KermenSF User v2.0.1: Kunci kembali proteksi Anti-Uninstall (LOCK_UNINSTALL), Pesan Peringatan Custom saat dikunci Admin, & Live CCTV responsif (4s normal / 30s hemat daya).",
+  "sha256": "b1d55951b2ea187b6430f7d391929e3a350d42852123a8c293d4fdf503587759",
+  "releaseNotes": "KermenSF User v2.0.2: Halaman Lockout Admin otomatis muncul di atas layar kunci + Pesan Peringatan Custom, & kirim detail spesifikasi HP ke Admin.",
   "mandatory": false
 }
