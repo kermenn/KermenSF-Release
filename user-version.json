@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "2.0.3",
+  "versionCode": 26,
+  "versionName": "2.0.4",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-User-release.apk",
-  "sha256": "89b97313dd46e346f98574ef12fbf59f8dfafb0727550e3711275164bb64ecf3",
-  "releaseNotes": "KermenSF User v2.0.3: Pembaruan sinkronisasi versi & stabilitas Auto-Update (ON_RESUME check).",
+  "sha256": "8377249b607a5b8ce9f65e8db16994080ca17a0a2e635767f095f8b19fb55409",
+  "releaseNotes": "KermenSF User v2.0.4: Dukungan Logout paksa dari Admin (FORCE_LOGOUT + auto-cabut kode), & sinyal READY instan untuk Live CCTV.",
   "mandatory": false
 }
