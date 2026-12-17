@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "2.0.1",
+  "versionCode": 24,
+  "versionName": "2.0.2",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-Admin-release.apk",
-  "sha256": "db80f2eecc4dab9cc9b5c2ef313cad85f5dfd33d0adff03a80e2a82f10abc0b3",
-  "releaseNotes": "KermenSF Admin v2.0.1: Saklar ON/OFF Izin Uninstall & Mode Hemat Daya di dashboard, Live CCTV langsung + Capture Foto ke Galeri, & Pesan Peringatan Custom saat Kunci HP.",
+  "sha256": "c14e375c0f40091cdea815f52e5db7f3c21923ddd341054ad48ad07c46eeaa0e",
+  "releaseNotes": "KermenSF Admin v2.0.2: UI/UX Samsung Find (Peta Gelap & Satelit gratis + Alamat otomatis), Relayout tombol Live CCTV + tunggu 30 detik, Compact Status Table & Detail Spesifikasi HP User.",
   "mandatory": false
 }
