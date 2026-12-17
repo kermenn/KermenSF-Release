@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.7.0",
+  "versionCode": 13,
+  "versionName": "1.7.1",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-release.apk",
-  "sha256": "eca9f43b43246f561cec3fb5068f94acb7f84a87c5545984e9e7920ba97a1e62",
-  "releaseNotes": "v1.7.0: Fix auto-lock saat Onboarding, Relayout Header + Menu Settings & Update Badge, Salin Kode Pairing, Full-Screen Foto + Simpan Galeri, & Mode Ultra Hemat Daya.",
+  "sha256": "7ef3978a8a83596a15b7af5fddf8dc76be0b77d26829187acf9a77b5220bcd45",
+  "releaseNotes": "v1.7.1: Audit Backend & Supabase (4 index performa, bucket media private + Signed URLs, RLS ketat, auto-cleanup data lama, validasi kode pairing, & fallback monitor 30s).",
   "mandatory": false
 }
