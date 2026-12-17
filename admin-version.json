@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "2.0.2",
+  "versionCode": 25,
+  "versionName": "2.0.3",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-Admin-release.apk",
-  "sha256": "c14e375c0f40091cdea815f52e5db7f3c21923ddd341054ad48ad07c46eeaa0e",
-  "releaseNotes": "KermenSF Admin v2.0.2: UI/UX Samsung Find (Peta Gelap & Satelit gratis + Alamat otomatis), Relayout tombol Live CCTV + tunggu 30 detik, Compact Status Table & Detail Spesifikasi HP User.",
+  "sha256": "2fc72d20b41622f5ed4f878d8e842d3f3f3a63d1a2693e7464ef6fbde122509e",
+  "releaseNotes": "KermenSF Admin v2.0.3: Fix Peta Gelap bersih tanpa watermark API Key, Draggable Bottom Sheet 3 ukuran ala Samsung Find, & cek izin Auto-Update APK di Pengaturan.",
   "mandatory": false
 }
