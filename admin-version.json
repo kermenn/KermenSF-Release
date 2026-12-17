@@ -1,0 +1,8 @@
+{
+  "versionCode": 22,
+  "versionName": "2.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-Admin-release.apk",
+  "sha256": "2c52bd024c92b00d8232dabdf4231d98a4b5680df78e4d54e70bd65e8dc9ea76",
+  "releaseNotes": "KermenSF Admin v2.0.0: Aplikasi Admin terpisah, Multi-User Dashboard, Hardening RLS Supabase, Log Persisten 24 Jam di Settings, UI Update Dark Cyber, & Konfirmasi Keluar.",
+  "mandatory": false
+}
