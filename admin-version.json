@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "2.0.3",
+  "versionCode": 26,
+  "versionName": "2.0.4",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-Admin-release.apk",
-  "sha256": "2fc72d20b41622f5ed4f878d8e842d3f3f3a63d1a2693e7464ef6fbde122509e",
-  "releaseNotes": "KermenSF Admin v2.0.3: Fix Peta Gelap bersih tanpa watermark API Key, Draggable Bottom Sheet 3 ukuran ala Samsung Find, & cek izin Auto-Update APK di Pengaturan.",
+  "sha256": "ea7836570b171fc00043a6add8acb3e26aedb2bbea79ac080e1695ab2bada0d4",
+  "releaseNotes": "KermenSF Admin v2.0.4: Logout di Semua Perangkat (hanguskan kode pairing lama), Rename & Delete User, serta Live CCTV KNOCK -> Lampu Hijau agar langsung terhubung.",
   "mandatory": false
 }
