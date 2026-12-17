@@ -1,0 +1,8 @@
+{
+  "versionCode": 22,
+  "versionName": "2.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-User-release.apk",
+  "sha256": "c0525b515c53989735e67803ef3013db1176771d244b9ab72f75973dc32085e2",
+  "releaseNotes": "KermenSF User v2.0.0: Aplikasi User ringan & terpisah, Hardening RLS Supabase, Log Persisten 24 Jam (Collapsible), Optimasi Mode Ultra Hemat Daya, & Konfirmasi Keluar.",
+  "mandatory": false
+}
