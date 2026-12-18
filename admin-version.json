@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "2.0.4",
+  "versionCode": 27,
+  "versionName": "2.0.5",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-Admin-release.apk",
-  "sha256": "ea7836570b171fc00043a6add8acb3e26aedb2bbea79ac080e1695ab2bada0d4",
-  "releaseNotes": "KermenSF Admin v2.0.4: Logout di Semua Perangkat (hanguskan kode pairing lama), Rename & Delete User, serta Live CCTV KNOCK -> Lampu Hijau agar langsung terhubung.",
+  "sha256": "5f812fa3d758a0df3d326493fbafc1da52b479f21a27e591cf4826bc71c6fa76",
+  "releaseNotes": "KermenSF Admin v2.0.5: Fix scroll floating panel & pusat kontrol, Live CCTV Lobby Pre-Check Lampu Hijau tanpa timeout, paralelisasi refresh, jam Sync Terakhir akurat, Android ID/SN info, & pemutar audio cepat multi-segmen.",
   "mandatory": false
 }
