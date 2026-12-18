@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "2.0.6",
+  "versionCode": 29,
+  "versionName": "2.0.7",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-Admin-release.apk",
-  "sha256": "b49ad8f84f35fc0c72bb2b90bb9f0aa298eb111a50638c412e0d5451c1fe3799",
-  "releaseNotes": "KermenSF Admin v2.0.6: Pengirim FCM High-Priority Wake Push (ala WhatsApp) saat kirim perintah Foto, Suara, Kunci HP, Sirine, & Live CCTV agar HP User langsung bangkit meski layar mati.",
+  "sha256": "ff89b99b227dc8eb86f2484b57231d6e42279e1a074b8823aa7001dc3bea4a55",
+  "releaseNotes": "KermenSF Admin v2.0.7: Jeda sesi PIN 3 menit (tidak langsung reset saat pindah app), fix kode pairing setelah logout semua perangkat, & perbaikan sesi JWT Live CCTV.",
   "mandatory": false
 }

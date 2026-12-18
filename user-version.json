@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "2.0.6",
+  "versionCode": 29,
+  "versionName": "2.0.7",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-User-release.apk",
-  "sha256": "ff1a8b8b5c7f00ab166efb3d57640ffb011aaf22ffbda30294f9817bbe53cd13",
-  "releaseNotes": "KermenSF User v2.0.6: Integrasi FCM High-Priority Push (bangkit instan saat layar mati/Doze), pemisahan LocationSyncService & LiveCctvService, ServiceWatchdogWorker 15m, onTaskRemoved auto-revive, & Anti-401 Auto-Session.",
+  "sha256": "dabb3159f2768479f5af97b8b68f1df549d68a5b029ea4c00dbb3cc13c3a5853",
+  "releaseNotes": "KermenSF User v2.0.7: Fix fatal RLS/Anon-Key saat background (auto-refresh JWT + ensureDeviceSession sebelum kirim READY Live CCTV & upload Foto/Audio) serta jeda sesi PIN 3 menit.",
   "mandatory": false
 }
