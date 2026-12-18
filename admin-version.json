@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "2.0.5",
+  "versionCode": 28,
+  "versionName": "2.0.6",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-Admin-release.apk",
-  "sha256": "5f812fa3d758a0df3d326493fbafc1da52b479f21a27e591cf4826bc71c6fa76",
-  "releaseNotes": "KermenSF Admin v2.0.5: Fix scroll floating panel & pusat kontrol, Live CCTV Lobby Pre-Check Lampu Hijau tanpa timeout, paralelisasi refresh, jam Sync Terakhir akurat, Android ID/SN info, & pemutar audio cepat multi-segmen.",
+  "sha256": "b49ad8f84f35fc0c72bb2b90bb9f0aa298eb111a50638c412e0d5451c1fe3799",
+  "releaseNotes": "KermenSF Admin v2.0.6: Pengirim FCM High-Priority Wake Push (ala WhatsApp) saat kirim perintah Foto, Suara, Kunci HP, Sirine, & Live CCTV agar HP User langsung bangkit meski layar mati.",
   "mandatory": false
 }

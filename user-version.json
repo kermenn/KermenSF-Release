@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "2.0.5",
+  "versionCode": 28,
+  "versionName": "2.0.6",
   "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/KermenSF-User-release.apk",
-  "sha256": "c916b56aae2433a546c9cd22ac30849767efbeaf67b14b0bf31490299e007c91",
-  "releaseNotes": "KermenSF User v2.0.5: WakeLock+WifiLock & kompresi cepat foto/suara saat layar mati, auto-reconnect WebSocket saat pindah jaringan, caching 5m, jam Sync Terakhir akurat, & detail Android ID/SN.",
+  "sha256": "ff1a8b8b5c7f00ab166efb3d57640ffb011aaf22ffbda30294f9817bbe53cd13",
+  "releaseNotes": "KermenSF User v2.0.6: Integrasi FCM High-Priority Push (bangkit instan saat layar mati/Doze), pemisahan LocationSyncService & LiveCctvService, ServiceWatchdogWorker 15m, onTaskRemoved auto-revive, & Anti-401 Auto-Session.",
   "mandatory": false
 }
