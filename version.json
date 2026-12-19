@@ -1,8 +1,8 @@
 {
-    "versionCode":  31,
-    "versionName":  "2.0.9-debug",
+    "versionCode":  32,
+    "versionName":  "2.0.10-debug",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-debug.apk",
-    "sha256":  "a3df6fab5e4ace39905e205bc85794cf62546438920037d437f6b89db5cae46f",
-    "releaseNotes":  "v2.0.9-debug: Two-way RLS fix (User bisa Foto/Ping/Sirine ke Admin), Live CCTV \u0026 tombol Admin tersembunyi penuh di User + unit test RoleAccessPolicy, serta logging lengkap + crash stacktrace.",
+    "sha256":  "e4b8c933c9c9ae00ed2a56ca1494951761518d7d980f75358717e7ae85a07152",
+    "releaseNotes":  "v2.0.10-debug: Compact Media Table \u0026 Pratinjau (Admin/User, hapus khusus Admin), Fix Sirine S22, Quick Tile SOS Notifikasi 2 Arah, Hapus Mode Ultra Hemat Daya \u0026 Riwayat Perjalanan Peta.",
     "mandatory":  false
 }
