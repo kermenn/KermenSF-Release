@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.7.1",
-  "apkUrl": "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-release.apk",
-  "sha256": "7ef3978a8a83596a15b7af5fddf8dc76be0b77d26829187acf9a77b5220bcd45",
-  "releaseNotes": "v1.7.1: Audit Backend & Supabase (4 index performa, bucket media private + Signed URLs, RLS ketat, auto-cleanup data lama, validasi kode pairing, & fallback monitor 30s).",
-  "mandatory": false
+    "versionCode":  30,
+    "versionName":  "2.0.8-debug",
+    "apkUrl":  "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-debug.apk",
+    "sha256":  "cc2f457ec470adaecfbfbe6eb2dd40dfdb1efa5800032aa817d8ea66fa5ac7b6",
+    "releaseNotes":  "Single Unified APK (com.kermenn.kermensf) • Two-Way Secure Family (S22 \u003c-\u003e A51), Strict Android ID Gate, Cloudflare TURN Relay, Auto-Stop Camera Watchdog, Proactive JWT Refresh, Geofence FCM Alerts, Smooth Samsung Find Sheet \u0026 Futuristic Marker.",
+    "mandatory":  false
 }
