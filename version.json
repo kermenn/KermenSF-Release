@@ -1,8 +1,8 @@
 {
-    "versionCode":  32,
-    "versionName":  "2.0.10-debug",
+    "versionCode":  33,
+    "versionName":  "2.0.11-debug",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-debug.apk",
-    "sha256":  "e4b8c933c9c9ae00ed2a56ca1494951761518d7d980f75358717e7ae85a07152",
-    "releaseNotes":  "v2.0.10-debug: Compact Media Table \u0026 Pratinjau (Admin/User, hapus khusus Admin), Fix Sirine S22, Quick Tile SOS Notifikasi 2 Arah, Hapus Mode Ultra Hemat Daya \u0026 Riwayat Perjalanan Peta.",
+    "sha256":  "9ddbfd700ab3fb071d93208869cb230f9688ba7ab059695729d5f280ac373df8",
+    "releaseNotes":  "v2.0.11-debug: Hapus GuardianAlertMonitorService (fix notif SOS ke diri sendiri), Guard target_role FCM anti-self, Optimasi sleep (polling 30s + GPS adaptif 2m balanced, instan high-accuracy via FCM).",
     "mandatory":  false
 }
