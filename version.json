@@ -1,8 +1,8 @@
 {
-    "versionCode":  36,
-    "versionName":  "2.0.14-debug",
+    "versionCode":  37,
+    "versionName":  "2.0.15-debug",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-debug.apk",
-    "sha256":  "72e4d67a5f5317a8a8730a5dd5da47315bbb22ade0fe782a7551365232c77d9b",
+    "sha256":  "d4f48c5ceed53401ec22e41c85672f64f29b8fe87ce07393a38cfd44063a6f10",
     "mandatory":  false,
-    "releaseNotes":  "v2.0.14-debug: Burst polling OFFER/ICE 15 detik pasca-READY \u0026 resubscribe WebSocket WebRTC saat FCM bangun dari sleep."
+    "releaseNotes":  "v2.0.15-debug: Fix ganti kamera Live CCTV (pilihan eksplisit kamera Depan/Belakang utama + light polling 2s saat live) dan sinkronisasi waktu lokal HP di riwayat media."
 }
