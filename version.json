@@ -1,8 +1,8 @@
 {
-    "versionCode":  37,
-    "versionName":  "2.0.15-debug",
+    "versionCode":  38,
+    "versionName":  "2.0.16-debug",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-debug.apk",
-    "sha256":  "d4f48c5ceed53401ec22e41c85672f64f29b8fe87ce07393a38cfd44063a6f10",
+    "sha256":  "9beee5da75e41ea5f79b3124baebf9681bd8524f2e5efa61bf6c249ceb05a6bf",
     "mandatory":  false,
-    "releaseNotes":  "v2.0.15-debug: Fix ganti kamera Live CCTV (pilihan eksplisit kamera Depan/Belakang utama + light polling 2s saat live) dan sinkronisasi waktu lokal HP di riwayat media."
+    "releaseNotes":  "v2.0.16-debug: Autentikasi permanen ala WhatsApp via ANDROID_ID + HMAC (device-sync) tanpa JWT expired/RLS error saat sleep, jeda poll command 5m, WakeLock Live CCTV aktif saat CONNECTED/COMPLETED, dan perapihan tombol kontrol."
 }
