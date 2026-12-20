@@ -1,8 +1,8 @@
 {
-    "versionCode":  33,
-    "versionName":  "2.0.11-debug",
+    "versionCode":  34,
+    "versionName":  "2.0.12-debug",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-debug.apk",
-    "sha256":  "9ddbfd700ab3fb071d93208869cb230f9688ba7ab059695729d5f280ac373df8",
-    "releaseNotes":  "v2.0.11-debug: Hapus GuardianAlertMonitorService (fix notif SOS ke diri sendiri), Guard target_role FCM anti-self, Optimasi sleep (polling 30s + GPS adaptif 2m balanced, instan high-accuracy via FCM).",
-    "mandatory":  false
+    "sha256":  "43fe6f0dd2e02dda0055dcf2388f365e1df88a7ae54a56f36afb4dedc8013ad0",
+    "mandatory":  false,
+    "releaseNotes":  "v2.0.12-debug: GPS on-demand via FCM saat Refresh \u0026 heartbeat aman 60 menit, hapus polling WebRTC 30s, jeda auto-refresh saat background, cache URL media, dan pratinjau/simpan foto terpusat di Compact Table."
 }
