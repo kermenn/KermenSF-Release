@@ -1,8 +1,8 @@
 {
-    "versionCode":  39,
-    "versionName":  "2.0.17-debug",
+    "versionCode":  40,
+    "versionName":  "2.0.18-debug",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-debug.apk",
-    "sha256":  "b4f00d0a6d72c094cb4bd06c581ad3eb41af331e560814c73c84d470692bf46a",
+    "sha256":  "e98c68a4236380e6c18649f4692b0e2bae199e876107f0de17561a91c4afe8e9",
     "mandatory":  false,
-    "releaseNotes":  "v2.0.17-debug: Full Access 2 arah berbasis Mode SOS (Live CCTV, Foto, Suara 10s, Sirine, Lock terbuka saat SOS), Quick Tile SOS 1x ketuk + konfirmasi 60 detik, tombol Matikan Sirine di notifikasi, dan Akses Darurat Serep tersembunyi di Pengaturan."
+    "releaseNotes":  "v2.0.18-debug: Fix Cloudflare TURN HTTP 401 saat HP bangun dari sleep dengan mengarahkan fetchTurnIceServers melalui device-sync (ANDROID_ID + HMAC)."
 }
