@@ -1,8 +1,8 @@
 {
-    "versionCode":  40,
-    "versionName":  "2.0.18-debug",
+    "versionCode":  41,
+    "versionName":  "2.0.19-debug",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-debug.apk",
-    "sha256":  "e98c68a4236380e6c18649f4692b0e2bae199e876107f0de17561a91c4afe8e9",
+    "sha256":  "292bec76f71f32d0f4a32a6d2352e917dafbf0d9db2d8b5a9cc1c5afa48e195b",
     "mandatory":  false,
-    "releaseNotes":  "v2.0.18-debug: Fix Cloudflare TURN HTTP 401 saat HP bangun dari sleep dengan mengarahkan fetchTurnIceServers melalui device-sync (ANDROID_ID + HMAC)."
+    "releaseNotes":  "v2.0.19-debug: Upload \u0026 signed URL media via device-sync (zero JWT expired), pengaman crash startForeground Android 16 \u0026 SurfaceViewRenderer WebRTC, serta pre-download APK otomatis di latar belakang (sisa klik Install Sekarang)."
 }
