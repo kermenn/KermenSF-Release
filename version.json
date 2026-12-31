@@ -1,8 +1,8 @@
 {
-    "versionCode":  41,
-    "versionName":  "2.0.19-debug",
+    "versionCode":  42,
+    "versionName":  "2.0.20-debug",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-debug.apk",
-    "sha256":  "292bec76f71f32d0f4a32a6d2352e917dafbf0d9db2d8b5a9cc1c5afa48e195b",
+    "sha256":  "c756743e2c8d5e40be81d1aa47630aebc79e46782362705d5f1fdec31039c124",
     "mandatory":  false,
-    "releaseNotes":  "v2.0.19-debug: Upload \u0026 signed URL media via device-sync (zero JWT expired), pengaman crash startForeground Android 16 \u0026 SurfaceViewRenderer WebRTC, serta pre-download APK otomatis di latar belakang (sisa klik Install Sekarang)."
+    "releaseNotes":  "v2.0.20-debug: Direct Storage REST API di device-sync v5, timeout upload 25s, log error media upload, dan auto-poll perintah PENDING saat layar aplikasi dibuka."
 }
