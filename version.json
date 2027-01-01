@@ -1,8 +1,8 @@
 {
-    "versionCode":  42,
-    "versionName":  "2.0.20-debug",
+    "versionCode":  43,
+    "versionName":  "2.0.21-debug",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-debug.apk",
-    "sha256":  "c756743e2c8d5e40be81d1aa47630aebc79e46782362705d5f1fdec31039c124",
+    "sha256":  "6cac593bfe004c9aab191a76fc48b986ae538a9bf9306045cb3fefb130984ed6",
     "mandatory":  false,
-    "releaseNotes":  "v2.0.20-debug: Direct Storage REST API di device-sync v5, timeout upload 25s, log error media upload, dan auto-poll perintah PENDING saat layar aplikasi dibuka."
+    "releaseNotes":  "v2.0.21-debug: Live monitoring log kedua HP langsung ke tabel Supabase device_logs + detail log kamera CameraX (tanpa mengubah logika fitur)."
 }
