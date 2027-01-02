@@ -1,8 +1,8 @@
 {
-    "versionCode":  43,
-    "versionName":  "2.0.21-debug",
+    "versionCode":  44,
+    "versionName":  "2.0.22-debug",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/KermenSF-Release/main/app-debug.apk",
-    "sha256":  "6cac593bfe004c9aab191a76fc48b986ae538a9bf9306045cb3fefb130984ed6",
+    "sha256":  "427d3f06f9707852901923d9c55a1021aa12c663c2124aaf1de59bce27675a7f",
     "mandatory":  false,
-    "releaseNotes":  "v2.0.21-debug: Live monitoring log kedua HP langsung ke tabel Supabase device_logs + detail log kamera CameraX (tanpa mengubah logika fitur)."
+    "releaseNotes":  "v2.0.22-debug: Pre-download update senyap di latar belakang, notifikasi wajib update baru muncul setelah APK siap Install Sekarang."
 }
